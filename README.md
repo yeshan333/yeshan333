@@ -35,9 +35,9 @@ Bash           2 hrs 24 mins         █░░░░░░░░░░░░░�
 ## Recent Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [从容器到 Agent Sandbox：AI Agent 执行基础设施的技术演进](https://shansan.top/2026/12/27/agent-sandbox-evolution/)
 - [可控并发测试实战指南：告别偶发 Flaky，像导演一样精准抓出深层竞态 Bug](https://shansan.top/2026/11/22/controlled-concurrency-testing-deep-dive/)
 - [深入 vLLM：从网关请求到 GPU 批处理的推理引擎实现](https://shansan.top/2026/07/12/vllm-inference-engine-deep-dive/)
 - [AI 时代快速了解自己感兴趣的计算机辅助的“制作工艺”管线](https://shansan.top/2026/06/19/learn-with-ai-friends/)
 - [深入 Go Race Detector（Go 数据竞争检测器）：从编译器插桩到 ThreadSanitizer 运行时](https://shansan.top/2026/06/10/deep-dive-go-race-detector/)
-- [Emscripten 的 WebAssembly 编译实现解析](https://shansan.top/2026/06/09/emscripten-wasm-compilation-deep-dive/)
 <!-- BLOG-POST-LIST:END -->
